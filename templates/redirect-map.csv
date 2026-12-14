@@ -1,0 +1,6 @@
+old_url,new_url,status,type,notes
+/old-shop.html,https://example.com/shop/,301,page,"Main shop moved"
+/old-product.html,https://example.com/product/vp-101/,301,product,"SKU VP-101"
+/category/old-cat/,https://example.com/product-category/pods/,301,category,""
+/about-us.html,https://example.com/about/,301,page,""
+/blog/old-post/,https://example.com/blog/new-post/,301,post,""

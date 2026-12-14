@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="t d">
+<title id="t">Technical SEO — Website Builder Skills 09/13</title>
+<desc id="d">Crawlable, canonical, schema-ready pages.</desc>
+<defs>
+  <radialGradient id="g" cx="0" cy="0" r="1" gradientTransform="translate(1080 40) rotate(135) scale(420 260)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#b6ff3c" stop-opacity=".22"/><stop offset="1" stop-color="#b6ff3c" stop-opacity="0"/>
+  </radialGradient>
+  <style>
+    .kick { font: 700 16px Arial, sans-serif; letter-spacing: .08em; fill: #9fb3a8; }
+    .num { font: 700 150px Arial, sans-serif; fill: #b6ff3c; fill-opacity: .14; }
+    .title { font: 700 62px Arial, sans-serif; fill: #f3f7f1; }
+    .tag { font: 400 24px Arial, sans-serif; fill: #c8d6cd; }
+    .chip { font: 700 15px Arial, sans-serif; fill: #d8f5b0; }
+    .small { font: 400 15px Arial, sans-serif; fill: #788c80; }
+  </style>
+</defs>
+<rect width="1280" height="640" fill="#071006"/>
+<rect width="1280" height="640" fill="url(#g)"/>
+<text x="985" y="300" class="num">09</text>
+<text x="64" y="82" class="kick">WEBSITE BUILDER SKILLS  ·  09/13</text>
+<rect x="64" y="106" width="68" height="5" rx="2.5" fill="#b6ff3c"/>
+<text x="60" y="206" class="title">Technical</text>
+<text x="60" y="278" class="title">SEO</text>
+<text x="64" y="396" class="tag">Crawlable, canonical, schema-ready pages.</text>
+<rect x="64" y="492" width="95" height="42" rx="21" fill="#122416" stroke="#b6ff3c" stroke-opacity=".3"/><text x="111.5" y="519" text-anchor="middle" class="chip">Schema</text>
+<rect x="173" y="492" width="123" height="42" rx="21" fill="#122416" stroke="#b6ff3c" stroke-opacity=".3"/><text x="234.5" y="519" text-anchor="middle" class="chip">Redirects</text>
+<rect x="310" y="492" width="104" height="42" rx="21" fill="#122416" stroke="#b6ff3c" stroke-opacity=".3"/><text x="362.0" y="519" text-anchor="middle" class="chip">Sitemap</text>
+<text x="64" y="592" class="small">github.com/YOUR_USERNAME/technical-seo  ·  MIT License  ·  OpenCode / Claude Code / Codex</text>
+</svg>
